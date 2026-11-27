@@ -61,27 +61,6 @@
         <p><strong>TasteBook</strong></strong> - Sign up and share your favorite dishes! Like posts and customize your own profile!</p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">ApplyWise</h3>
-        <br />
-        <a target="_blank" href="https://github.com/ArnauDavis/ApplAI">
-            <img src="https://github.com/ArnauDavis/ApplAI/blob/main/frontend/public/ollamaCoverLetterDemo.gif" width="100%" alt="shadow"/>
-        </a>
-        <br />
-        <p align="center">
-          
-  <a href="https://github.com/ArnauDavis/ApplAI" target="_blank">
-    <img src="https://img.shields.io/static/v1?label=|&message=REPO&color=23555f&style=plastic&logo=github&logo-color=white"/></a>
-  <a href="https://github.com/ArnauDavis/ApplAI" target="_blank">
-    <img src="https://img.shields.io/static/v1?label=|&message=WEBSITE&color=cdf998&style=plastic&logo=wordpress&logo-color=white"/>
-  </a>
-      </p>
-        <p><strong>ApplyWise</strong> -Analyze job fit locally with AI and generate custom cover letters for every application!</p>
-    </td>
-
-  </tr>
-  
-<tr>
-    <td width="50%" valign="top">
       <h3 align="center">PantryPal</h3>
         <br />
       <a target="_blank" href="https://pantry-pal-dusky.vercel.app/">
@@ -97,6 +76,28 @@
   </a>
       </p>
         <p><strong>PantryPal</strong> - Leverage AI to discover ways to use whatever is in your pantry for delicious dishes!</p>
+    </td>
+    
+
+  </tr>
+  
+<tr>
+    <td width="50%" valign="top">
+      <h3 align="center">ApplyWise</h3>
+        <br />
+        <a target="_blank" href="https://github.com/ArnauDavis/ApplAI">
+            <img src="https://github.com/ArnauDavis/ApplAI/blob/main/frontend/public/ollamaCoverLetterDemo.gif" width="100%" alt="shadow"/>
+        </a>
+        <br />
+        <p align="center">
+          
+  <a href="https://github.com/ArnauDavis/ApplAI" target="_blank">
+    <img src="https://img.shields.io/static/v1?label=|&message=REPO&color=23555f&style=plastic&logo=github&logo-color=white"/></a>
+  <a href="https://github.com/ArnauDavis/ApplAI" target="_blank">
+    <img src="https://img.shields.io/static/v1?label=|&message=WEBSITE&color=cdf998&style=plastic&logo=wordpress&logo-color=white"/>
+  </a>
+      </p>
+        <p><strong>ApplyWise</strong> -Analyze job fit locally with AI and generate custom cover letters for every application!</p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">A PokéDex</h3>
