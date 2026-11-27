@@ -61,21 +61,18 @@
         <p><strong>TasteBook</strong></strong> - Sign up and share your favorite dishes! Like posts and customize your own profile!</p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">FormFusion</h3>
+      <h3 align="center">ApplyWise</h3>
         <br />
-        <a target="_blank" href="https://job-application-3lj4.onrender.com/">
-            <img src="https://github.com/ArnauDavis/job-application/blob/main/job-app-gif.gif" width="100%" alt="shadow"/>
+        <a target="_blank" href="https://github.com/ArnauDavis/ApplAI">
+            <img src="https://github.com/ArnauDavis/ApplAI/blob/main/frontend/public/ollamaCoverLetterDemo.gif" width="100%" alt="shadow"/>
         </a>
         <br />
         <p align="center">
           
-  <a href="https://github.com/ArnauDavis/job-application" target="_blank">
+  <a href="https://github.com/ArnauDavis/ApplAI" target="_blank">
     <img src="https://img.shields.io/static/v1?label=|&message=REPO&color=23555f&style=plastic&logo=github&logo-color=white"/></a>  
-  <a href="https://job-application-3lj4.onrender.com/" target="_blank">
-    <img src="https://img.shields.io/static/v1?label=|&message=WEBSITE&color=cdf998&style=plastic&logo=wordpress&logo-color=white"/>
-  </a>
       </p>
-        <p><strong>FormFusion</strong> - Manage submitted forms from admin page and download database as an organized excel file!</p>
+        <p><strong>ApplyWise</strong> -Analyze job fit locally with AI and generate custom cover letters for every application!</p>
     </td>
 
   </tr>
