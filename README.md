@@ -119,23 +119,6 @@
   </tr>
     <tr>
         <td width="50%" valign="top">
-      <h3 align="center">JavaScript Practice</h3>
-        <br />
-      <a target="_blank" href="https://github.com/ArnauDavis/JavaScriptPractice/blob/main/JavaScriptPractice.js">
-            <img src="https://github.com/ArnauDavis/JavaScriptPractice/blob/main/javascript-practice.gif" width="100%" alt="JS practice"/>
-        </a>
-       <br />
-    <p align="center">
-          
-  <a href="https://github.com/ArnauDavis/JavaScriptPractice" target="_blank">
-    <img src="https://img.shields.io/static/v1?label=|&message=REPO&color=23555f&style=plastic&logo=github&logo-color=white"/></a>
-  <a href="https://github.com/ArnauDavis/JavaScriptPractice/blob/main/JavaScriptPractice.js" target="_blank">
-    <img src="https://img.shields.io/static/v1?label=|&message=WEBSITE&color=cdf998&style=plastic&logo=wordpress&logo-color=white"/>
-  </a>
-      </p>
-        <p><strong>JavaScript Practice</strong> - A canvas of practice problems to learn new skills and enhance skills I'm currently working to develop.</p>
-    </td>
-    <td width="50%" valign="top">
       <h3 align="center">OG Bar Guide</h3>
         <br />
         <a target="_blank" href="https://o-gdrink-guide.vercel.app/">
@@ -151,6 +134,23 @@
   </a>
       </p>
         <p><strong>OG Bar Guide</strong> - Drink recipes conveniently organized for a fast paced bar, quiz yourself with flashcards!</p>
+    </td>
+        <td width="50%" valign="top">
+      <h3 align="center">JavaScript Practice</h3>
+        <br />
+      <a target="_blank" href="https://github.com/ArnauDavis/JavaScriptPractice/blob/main/JavaScriptPractice.js">
+            <img src="https://github.com/ArnauDavis/JavaScriptPractice/blob/main/javascript-practice.gif" width="100%" alt="JS practice"/>
+        </a>
+       <br />
+    <p align="center">
+          
+  <a href="https://github.com/ArnauDavis/JavaScriptPractice" target="_blank">
+    <img src="https://img.shields.io/static/v1?label=|&message=REPO&color=23555f&style=plastic&logo=github&logo-color=white"/></a>
+  <a href="https://github.com/ArnauDavis/JavaScriptPractice/blob/main/JavaScriptPractice.js" target="_blank">
+    <img src="https://img.shields.io/static/v1?label=|&message=WEBSITE&color=cdf998&style=plastic&logo=wordpress&logo-color=white"/>
+  </a>
+      </p>
+        <p><strong>JavaScript Practice</strong> - A canvas of practice problems to learn new skills and enhance skills I'm currently working to develop.</p>
     </td>
   </tr>
   
